@@ -1,0 +1,197 @@
+/*
+ * Cyberpunk 2077 menu-UI rofi theme
+ * Inspired by the in-game skill/perk screen:
+ * dark maroon gradient, red frames and text, cyan highlights, gold circuit accents.
+ *
+ * Install:  cp cyberpunk2077-menu.rasi ~/.config/rofi/
+ * Run:      rofi -show drun -theme cyberpunk2077-menu
+ * Needs:    rofi 1.7+ (gradient background), Rajdhani font, Papirus icons
+ */
+
+* {
+    red:        #ff4d4d;
+    red-dim:    #a82a30;
+    red-line:   #e8363a;
+    red-glow:   rgba(232, 54, 58, 0.22);
+    cyan:       #4ff0e6;
+    gold:       #d9a62b;
+    green:      #3df08a;
+    panel:      #1a1122;
+    bg:         #12070a;
+    dim:        #7a4a52;
+
+    background-color: transparent;
+    text-color:       @red;
+    font:             "Rajdhani SemiBold 15";
+    margin:           0;
+    padding:          0;
+    spacing:          0;
+}
+
+configuration {
+    modes:          [ drun, run, window ];
+    show-icons:     true;
+    icon-theme:     "Papirus";
+    display-drun:   "SEARCH";
+    display-run:    "EXEC";
+    display-window: "WINDOWS";
+    drun-display-format: "{name}";
+}
+
+window {
+    location:         center;
+    anchor:           center;
+    width:            760px;
+    background-color: @bg;
+    background-image: #1a0a0d;
+    border:           1px;
+    border-color:     @red-dim;
+    border-radius:    0;
+}
+
+mainbox {
+    padding:  18px 22px 20px 22px;
+    spacing:  14px;
+    children: [ inputbar, message, listview, mode-switcher ];
+}
+
+/* ---------- Top bar (search) ---------- */
+
+inputbar {
+    padding:      0 0 10px 0;
+    border:       0 0 2px 0;
+    border-color: @red-line;
+    spacing:      14px;
+    children:     [ prompt, entry, num-filtered-rows, textbox-sep, num-rows ];
+}
+
+prompt {
+    text-color:     @cyan;
+    font:           "Rajdhani Bold 20";
+    vertical-align: 0.5;
+}
+
+entry {
+    text-color:        @cyan;
+    placeholder:       "ENTER COMMAND";
+    placeholder-color: @dim;
+    cursor-color:      @cyan;
+    font:              "Rajdhani Bold 20";
+    vertical-align:    0.5;
+}
+
+num-filtered-rows, num-rows, textbox-sep {
+    text-color:     @gold;
+    font:           "Rajdhani Bold 17";
+    vertical-align: 0.5;
+}
+
+textbox-sep {
+    expand: false;
+    str:    "/";
+}
+
+/* ---------- Message (tooltip style) ---------- */
+
+message {
+    background-color: @panel;
+    border:           1px;
+    border-color:     @red-dim;
+    padding:          10px 14px;
+}
+
+textbox {
+    text-color: @red;
+    font:       "Rajdhani Medium 14";
+}
+
+/* ---------- List ---------- */
+
+listview {
+    lines:        8;
+    columns:      1;
+    fixed-height: true;
+    scrollbar:    true;
+    spacing:      4px;
+}
+
+scrollbar {
+    width:            3px;
+    handle-width:     3px;
+    handle-color:     @gold;
+    background-color: @red-glow;
+    margin:           0 0 0 8px;
+}
+
+element {
+    padding:          9px 14px;
+    spacing:          14px;
+    border:           1px;
+    border-color:     transparent;
+    background-color: transparent;
+}
+
+element-icon {
+    size:           28px;
+    vertical-align: 0.5;
+}
+
+element-text {
+    text-color:     inherit;
+    vertical-align: 0.5;
+}
+
+element normal.normal,
+element alternate.normal {
+    text-color: @red;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    text-color: @gold;
+}
+
+element normal.active,
+element alternate.active {
+    text-color: @green;
+}
+
+/* Selected row: red-tinted panel, cyan text, framed like a highlighted perk */
+element selected.normal {
+    background-color: @red-glow;
+    border-color:     @cyan;
+    text-color:       @cyan;
+}
+
+element selected.urgent {
+    background-color: @red-glow;
+    border-color:     @gold;
+    text-color:       @gold;
+}
+
+element selected.active {
+    background-color: @red-glow;
+    border-color:     @green;
+    text-color:       @green;
+}
+
+/* ---------- Tabs (BREACH PROTOCOL / QUICKHACKING style) ---------- */
+
+mode-switcher {
+    spacing: 8px;
+}
+
+button {
+    padding:          9px 12px;
+    horizontal-align: 0.5;
+    background-color: transparent;
+    border:           1px;
+    border-color:     @red-dim;
+    text-color:       @red;
+}
+
+button selected {
+    background-color: @red-glow;
+    border-color:     @red-line;
+    text-color:       @cyan;
+}
