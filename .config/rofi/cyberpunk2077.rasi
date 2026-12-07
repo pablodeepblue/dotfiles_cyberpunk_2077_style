@@ -9,13 +9,12 @@
  */
 
 * {
-    red:        #ff4d4d;
+    red:        #E8232E;
     red-dim:    #a82a30;
     red-line:   #e8363a;
     red-glow:   rgba(232, 54, 58, 0.22);
-    cyan:       #4ff0e6;
-    gold:       #d9a62b;
-    green:      #3df08a;
+    cyan:       #00F0FF;
+    gold:       #f0e64f;
     panel:      #1a1122;
     bg:         #12070a;
     dim:        #7a4a52;
@@ -81,7 +80,7 @@ entry {
 }
 
 num-filtered-rows, num-rows, textbox-sep {
-    text-color:     @gold;
+    text-color:     @cyan;
     font:           "Rajdhani Bold 17";
     vertical-align: 0.5;
 }
@@ -118,7 +117,7 @@ listview {
 scrollbar {
     width:            3px;
     handle-width:     3px;
-    handle-color:     @gold;
+    handle-color:     @cyan;
     background-color: @red-glow;
     margin:           0 0 0 8px;
 }
@@ -153,7 +152,7 @@ element alternate.urgent {
 
 element normal.active,
 element alternate.active {
-    text-color: @green;
+    text-color: @gold;
 }
 
 /* Selected row: red-tinted panel, cyan text, framed like a highlighted perk */
@@ -171,8 +170,8 @@ element selected.urgent {
 
 element selected.active {
     background-color: @red-glow;
-    border-color:     @green;
-    text-color:       @green;
+    border-color:     @gold;
+    text-color:       @gold;
 }
 
 /* ---------- Tabs (BREACH PROTOCOL / QUICKHACKING style) ---------- */

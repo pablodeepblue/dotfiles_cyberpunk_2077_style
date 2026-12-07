@@ -1,0 +1,11 @@
+ARASAKA RED:       #E8232E  # Corporate / danger
+NET CYAN:          #00F0FF  # Active UI / user input
+CYBER YELLOW:      #FCEE0A  # Alerts / highlights
+CHROME STEEL:      #C8CCCF  # Neutral / borders
+NIGHT CITY BLACK:  #0A0A14  # Background
+
+HOLOGRAM MAGENTA:  #FF2E9C  # Secondary UI / accents
+VOODOO VIOLET:     #7A2EE8  # Special actions / secondary accents
+STREET ORANGE:     #FF7A2E  # Warnings / notifications
+MILITECH GREEN:    #3D8C4A  # Success / confirmation
+TRAUMA BLUE:       #3D5CFF  # Information / system status

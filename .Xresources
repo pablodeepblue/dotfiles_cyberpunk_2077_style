@@ -1,0 +1,48 @@
+! --- Cyberpunk perk-screen theme ---
+XTerm*renderFont:        true
+XTerm*faceName:          MesloLGS NF:style=Regular
+XTerm*faceNameDoublesize: MesloLGS NF
+XTerm*faceSize:          12
+XTerm*locale:            true
+
+XTerm*background:           #180d12
+XTerm*foreground:           #00F0FF
+XTerm*cursorColor:          #00F0FF
+XTerm*highlightColor:       #E8232E
+XTerm*highlightTextColor:   #00F0FF
+XTerm*highlightColorMode:   true
+XTerm*pointerColor:         #fdf9fb
+XTerm*pointerColorBackground: #0b0507
+
+XTerm*boldColors:        false
+XTerm*colorBDMode:       false
+XTerm*cursorBlink:       false
+XTerm*internalBorder:    14
+XTerm*borderWidth:       0
+XTerm*scrollBar:         false
+XTerm*saveLines:         10000
+
+! normal
+XTerm*color0:  #241016
+XTerm*color1:  #ff5a54
+XTerm*color2:  #8fd694
+XTerm*color3:  #f5d547
+XTerm*color4:  #4fa8c9
+XTerm*color5:  #d9588a
+XTerm*color6:  #5ef6ff
+XTerm*color7:  #e8c9c4
+! bright
+XTerm*color8:  #4a2a30
+XTerm*color9:  #ff6b6b
+XTerm*color10: #5cffb0
+XTerm*color11: #ffd84a
+XTerm*color12: #4fc3e8
+XTerm*color13: #ff6fa8
+XTerm*color14: #8ffaff
+XTerm*color15: #e8fcff
+
+XTerm*selectToClipboard: true
+
+XTerm*VT100.translations: #override \
+    Ctrl Shift <Key>C: copy-selection(CLIPBOARD) \n\
+    Ctrl Shift <Key>V: insert-selection(CLIPBOARD)
