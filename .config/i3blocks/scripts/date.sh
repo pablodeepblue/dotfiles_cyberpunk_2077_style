@@ -1,0 +1,1 @@
+date '+<span color="#00F0FF">%a %d %b</span> <span color="#00F0FF">%H:%M:%S</span>'

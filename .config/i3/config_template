@@ -1,0 +1,38 @@
+set $term xterm
+set $mod Mod4
+
+set $left h
+set $down j
+set $up k
+set $right l
+
+set $menu rofi -show drun -show-icons -terminal $term
+
+set $volsig pkill -RTMIN+10 i3blocks
+set $brisig pkill -RTMIN+9 i3blocks
+
+include ~/.config/misc/multibar.conf
+
+include ~/.config/misc/agnostic.conf
+
+tiling_drag modifier titlebar
+
+for_window [class="^XTerm"] border pixel 2
+
+font pango:monospace 12
+gaps inner 10
+gaps outer 0
+smart_gaps on
+
+exec --no-startup-id dex --autostart --environment i3
+exec --no-startup-id xss-lock --ignore-sleep --ignore-xss --transfer-sleep-lock -- i3lock-fancy --nofork
+
+include ~/.config/misc/wireplumber.conf
+include ~/.config/misc/playerctl.conf
+
+include ~/.config/misc/brightnessctl.conf
+
+include ~/.config/misc/workspaces.conf
+
+# exit i3 (logs you out of your X session)
+bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'You pressed the exit shortcut. Do you really want to exit i3? This will end your X session.' -B 'Yes, exit i3' 'i3-msg exit'"

@@ -1,0 +1,1 @@
+free -h | awk '/^Mem/ {printf "<span color=\"#00F0FF\">%s/%s</span>\n", $3, $2}'
