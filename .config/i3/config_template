@@ -1,3 +1,5 @@
+include ~/.config/misc/pallet.conf
+
 set $term xterm
 set $mod Mod4
 

@@ -1,3 +1,5 @@
+include ~/.config/misc/pallet.conf
+
 set $term foot
 set $mod Mod4
 
@@ -17,7 +19,7 @@ include ~/.config/misc/agnostic.conf
 
 for_window [app_id="^foot"] border pixel 2
 
-output * bg #000000 solid_color
+output * bg $BACKGROUND solid_color
 
 include ~/.config/misc/pulseaudio.conf
 include ~/.config/misc/playerctl.conf

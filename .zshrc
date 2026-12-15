@@ -22,4 +22,4 @@ bindkey -e
 
 # Prompt
 setopt PROMPT_SUBST
-PROMPT='%F{203}%n%f%F{252}@%f%F{205}%m%f %F{135}%~%f %F{51}❯%f '
+PROMPT='%F{39}%n@%m %~ [>]%f '

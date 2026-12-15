@@ -1,4 +1,8 @@
 ! --- Cyberpunk perk-screen theme ---
+XTerm*decTerminalID: vt340
+XTerm*numColorRegisters: 256
+XTerm*sixelScrolling: true
+
 XTerm*renderFont:        true
 XTerm*faceName:          MesloLGS NF:style=Regular
 XTerm*faceNameDoublesize: MesloLGS NF
@@ -6,10 +10,10 @@ XTerm*faceSize:          12
 XTerm*locale:            true
 
 XTerm*background:           #180d12
-XTerm*foreground:           #00F0FF
-XTerm*cursorColor:          #00F0FF
-XTerm*highlightColor:       #E8232E
-XTerm*highlightTextColor:   #00F0FF
+XTerm*foreground:           #6CCFD6
+XTerm*cursorColor:          #6CCFD6
+XTerm*highlightColor:       #E0606A
+XTerm*highlightTextColor:   #6CCFD6
 XTerm*highlightColorMode:   true
 XTerm*pointerColor:         #fdf9fb
 XTerm*pointerColorBackground: #0b0507

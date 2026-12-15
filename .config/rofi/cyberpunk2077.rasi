@@ -9,11 +9,11 @@
  */
 
 * {
-    red:        #E8232E;
+    red:        #E0606A;
     red-dim:    #a82a30;
     red-line:   #e8363a;
     red-glow:   rgba(232, 54, 58, 0.22);
-    cyan:       #00F0FF;
+    cyan:       #6CCFD6;
     gold:       #f0e64f;
     panel:      #1a1122;
     bg:         #12070a;

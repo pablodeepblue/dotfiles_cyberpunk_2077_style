@@ -2,7 +2,8 @@
 # Volume block for i3blocks (PulseAudio or PipeWire), Cyberpunk palette.
 # Uses pactl (PulseAudio / pipewire-pulse), falls back to wpctl (WirePlumber).
 # Click: left = mute, right = pavucontrol, scroll = volume up/down.
-CYAN="#00F0FF"; RED="#ff4d4d"; GREY="#6b7280"; GOLD="#d9a62b"
+source "$(dirname "${BASH_SOURCE[0]}")/palette.sh"
+
 STEP=5; MAX=100
 
 if command -v pactl >/dev/null && pactl info >/dev/null 2>&1; then
@@ -42,12 +43,12 @@ case "$BLOCK_BUTTON" in
 esac
 
 if ! vol=$(get_vol); then
-  echo "<span color=\"$RED\">N/A</span>"
+  echo "<span color=\"$UI_COLOR\">N/A</span>"
   exit 0
 fi
 
 if is_muted; then
-  echo "<span color=\"$GOLD\">MUTE (${vol}%)</span>"
+  echo "<span color=\"$ALERT_UI\">MUTE (${vol}%)</span>"
 else
-  echo "<span color=\"$CYAN\">${vol}%</span>"
+  echo "<span color=\"$ACTIVE_UI\">${vol}%</span>"
 fi

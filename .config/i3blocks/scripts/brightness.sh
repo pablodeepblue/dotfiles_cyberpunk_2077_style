@@ -1,5 +1,7 @@
 #!/bin/bash
 
+source "$(dirname "${BASH_SOURCE[0]}")/palette.sh"
+
 for device in /sys/class/backlight/*; do
     [ -e "$device/brightness" ] || continue
 
@@ -15,7 +17,7 @@ for device in /sys/class/backlight/*; do
         *)       label=$name ;;
     esac
 
-    printf '<span color="#00F0FF">%s%% (%s) </span>' "$percent" "$label" 
+    printf '<span color="%s">%s%% (%s) </span>' "$ACTIVE_UI" "$percent" "$label"
 done
 echo
 echo

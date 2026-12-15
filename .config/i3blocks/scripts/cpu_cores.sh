@@ -4,7 +4,8 @@
 SAMPLE=${SAMPLE:-0.5}
 MODE=${MODE:-bars}
 
-CYAN="#00F0FF"; GOLD="#fcee0a"; RED="#ff4d4d"
+source "$(dirname "${BASH_SOURCE[0]}")/palette.sh"
+
 BARS=(▁ ▂ ▃ ▄ ▅ ▆ ▇ █)
 
 snap() {
@@ -18,9 +19,9 @@ while read -r n t i; do T1[$n]=$t; I1[$n]=$i; names+=("$n"); done < <(snap)
 sleep "$SAMPLE"
 
 color() {  # $1 = percent
-  if   (( $1 >= 80 )); then echo "$RED"
-  elif (( $1 >= 50 )); then echo "$GOLD"
-  else echo "$CYAN"; fi
+  if   (( $1 >= 80 )); then echo "$UI_COLOR"
+  elif (( $1 >= 50 )); then echo "$ALERT_UI"
+  else echo "$ACTIVE_UI"; fi
 }
 
 total=""; cores=""
@@ -38,4 +39,4 @@ while read -r n t i; do
   fi
 done < <(snap)
 
-echo "$total<span color=\"#6b7280\"></span> ${cores% }"
+echo "$total<span color=\"$NEUTRAL_UI\"></span> ${cores% }"

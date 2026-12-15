@@ -1,3 +1,11 @@
+set $UI_COLOR #E8232E
+set $ACTIVE_UI #00F0FF
+set $ALERT_UI #FCEE0A
+set $NEUTRAL_UI #C8CCCF
+set $BACKGROUND #0A0A14
+set $UI_BACKGROUND #2d1010
+
+
 set $term xterm
 set $mod Mod4
 
@@ -19,17 +27,18 @@ bar {
 
     colors {
         # dark maroon, slightly translucent
-        background #000000
-        statusline #E8232E
+        background $BACKGROUND
+        statusline $UI_COLOR
 
         #                  border        background  text
-        focused_workspace  #00F0FF    #102D2C   #00F0FF
-        active_workspace   #E8232E    #180d12   #E8232E
-        inactive_workspace #E8232E    #180d12   #E8232E
-        urgent_workspace   #FCEE0A    #2d2d10   #FCEE0A
-        binding_mode       #FCEE0A    #2d2d10   #FCEE0A
+        focused_workspace  $ACTIVE_UI  #102D2C   $ACTIVE_UI
+        active_workspace   $UI_COLOR   #180d12   $UI_COLOR
+        inactive_workspace $UI_COLOR   #180d12   $UI_COLOR
+        urgent_workspace   $ALERT_UI   #2d2d10   $ALERT_UI
+        binding_mode       $ALERT_UI   #2d2d10   $ALERT_UI
     }
 }
+
 
 # change focus
 bindsym $mod+$left focus left
@@ -80,9 +89,9 @@ bindsym $mod+space focus mode_toggle
 default_border none
 default_floating_border none
 
-client.focused          #E8232E #2d1010    #E8232E #E8232E   #E8232E
-client.focused_inactive #E8232E #2d1010    #E8232E #E8232E   #E8232E
-client.unfocused        #E8232E #2d1010    #E8232E #E8232E   #E8232E
+client.focused          $UI_COLOR $UI_BACKGROUND    $UI_COLOR $UI_COLOR   $UI_COLOR
+client.focused_inactive $UI_COLOR $UI_BACKGROUND    $UI_COLOR $UI_COLOR   $UI_COLOR
+client.unfocused        $UI_COLOR $UI_BACKGROUND    $UI_COLOR $UI_COLOR   $UI_COLOR
 
 # Kill focused window
 bindsym $mod+Shift+q kill
